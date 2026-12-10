@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Saikalash/Leetcode/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/Saikalash/Leetcode/tree/master/0079-word-search) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Saikalash/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/Saikalash/Leetcode/tree/master/2390-removing-stars-from-a-string) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Saikalash/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/Saikalash/Leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Saikalash/Leetcode/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/Saikalash/Leetcode/tree/master/0049-group-anagrams) |
 | [0078-subsets](https://github.com/Saikalash/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Saikalash/Leetcode/tree/master/0079-word-search) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Saikalash/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Saikalash/Leetcode/tree/master/0049-group-anagrams) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Saikalash/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Saikalash/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Saikalash/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -50,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Saikalash/Leetcode/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/Saikalash/Leetcode/tree/master/0049-group-anagrams) |
 | [0435-non-overlapping-intervals](https://github.com/Saikalash/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [3169-count-days-without-meetings](https://github.com/Saikalash/Leetcode/tree/master/3169-count-days-without-meetings) |
 | [3731-find-missing-elements](https://github.com/Saikalash/Leetcode/tree/master/3731-find-missing-elements) |
