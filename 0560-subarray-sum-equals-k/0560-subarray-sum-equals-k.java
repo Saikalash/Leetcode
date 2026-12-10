@@ -1,22 +1,20 @@
 class Solution {
     public int subarraySum(int[] a, int k) {
         int n = a.length;
-        int sum =0;
+        HashMap<Integer,Integer> h =new HashMap<>();
+        h.put(0,1);
+        int total =0;
         int count=0;
         for(int i=0;i<n;i++)
         {
-            sum=0;
-            for(int j=i;j<n;j++)
+            total+=a[i];
+            if(h.containsKey(total-k))
             {
-                sum+=a[j];
-                if(sum==k)
-                {
-                    count++;
-                    //break;
-                }
+                count+=h.get(total-k);
+
             }
+            h.put(total,h.getOrDefault(total,0)+1);
         }
         return count;
-        
     }
 }
